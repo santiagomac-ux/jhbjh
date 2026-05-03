@@ -1,0 +1,8 @@
+{
+  "name": "jhbjh",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "agent-browser": "^0.26.0"
+  }
+}
